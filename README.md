@@ -82,10 +82,10 @@
 
 <!-- JOKE:START -->
 <details>
-<summary><b>🤣 Why did the FPL manager become a backend dev?</b> &nbsp;(click for the punchline)</summary>
+<summary><b>🤣 What's a footballer's favourite HTTP status?</b> &nbsp;(click for the punchline)</summary>
 <br>
 
-**Already used to everything breaking right before the deadline.**
+**302: moved to another club.**
 
 <sub>New joke every day.</sub>
 
