@@ -82,10 +82,10 @@
 
 <!-- JOKE:START -->
 <details>
-<summary><b>🤣 Why don't defenders trust floating point?</b> &nbsp;(click for the punchline)</summary>
+<summary><b>🤣 How many ML engineers does it take to take a penalty?</b> &nbsp;(click for the punchline)</summary>
 <br>
 
-**0.1 + 0.2 lets in a goal every time.**
+**One. But first they need 10,000 labelled penalties.**
 
 <sub>New joke every day.</sub>
 
