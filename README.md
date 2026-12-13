@@ -82,10 +82,10 @@
 
 <!-- JOKE:START -->
 <details>
-<summary><b>🤣 Why did the data scientist get a red card?</b> &nbsp;(click for the punchline)</summary>
+<summary><b>🤣 My model predicted a 1-1 draw nine times this gameweek.</b> &nbsp;(click for the punchline)</summary>
 <br>
 
-**Too many unforced errors in the validation set.**
+**It's not wrong, it's just very Premier League.**
 
 <sub>New joke every day.</sub>
 
