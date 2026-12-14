@@ -82,10 +82,10 @@
 
 <!-- JOKE:START -->
 <details>
-<summary><b>🤣 My model predicted a 1-1 draw nine times this gameweek.</b> &nbsp;(click for the punchline)</summary>
+<summary><b>🤣 Why do Python devs make good goalkeepers?</b> &nbsp;(click for the punchline)</summary>
 <br>
 
-**It's not wrong, it's just very Premier League.**
+**They catch every exception.**
 
 <sub>New joke every day.</sub>
 
