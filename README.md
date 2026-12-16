@@ -82,10 +82,10 @@
 
 <!-- JOKE:START -->
 <details>
-<summary><b>🤣 Why do Python devs make good goalkeepers?</b> &nbsp;(click for the punchline)</summary>
+<summary><b>🤣 What's a footballer's favourite HTTP status?</b> &nbsp;(click for the punchline)</summary>
 <br>
 
-**They catch every exception.**
+**302: moved to another club.**
 
 <sub>New joke every day.</sub>
 
