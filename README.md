@@ -82,10 +82,10 @@
 
 <!-- JOKE:START -->
 <details>
-<summary><b>🤣 What's a footballer's favourite HTTP status?</b> &nbsp;(click for the punchline)</summary>
+<summary><b>🤣 Why was the API so calm after the derby?</b> &nbsp;(click for the punchline)</summary>
 <br>
 
-**302: moved to another club.**
+**It had already handled the 500s.**
 
 <sub>New joke every day.</sub>
 
