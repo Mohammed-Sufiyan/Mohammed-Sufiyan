@@ -82,10 +82,10 @@
 
 <!-- JOKE:START -->
 <details>
-<summary><b>🤣 Why was the API so calm after the derby?</b> &nbsp;(click for the punchline)</summary>
+<summary><b>🤣 I benched Haaland once.</b> &nbsp;(click for the punchline)</summary>
 <br>
 
-**It had already handled the 500s.**
+**git blame still points at me.**
 
 <sub>New joke every day.</sub>
 
